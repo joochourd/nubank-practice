@@ -2,18 +2,6 @@
 
 Simulacro de 60 minutos con un proyecto ya configurado. Podés hacerlo por etapas, sin reloj, si querés discutir cada decisión. El ejercicio se reconstruyó a partir de un relato. No es material oficial de Nubank.
 
-## Empezar en Codex
-
-1. Descomprimí el ZIP y abrí la carpeta `event-collector` como proyecto en Codex. En la raíz vas a ver `gradlew`, `build.gradle.kts` y `AGENTS.md`.
-2. Abrí [CHALLENGE.md](CHALLENGE.md) y [PLAN.md](PLAN.md) en paralelo. El primero contiene el enunciado en inglés. En el segundo anotá las respuestas del entrevistador y el orden de trabajo.
-3. Usá este mensaje para empezar con concurrencia.
-
-> Leé AGENTS.md y CHALLENGE.md. Empecemos con el caso de un evento y dos consumidores. Haceme una sola pregunta y esperá mi hipótesis. Por ahora no edites nada ni ejecutes el laboratorio.
-
-Para practicar la entrevista completa desde cero, usá este otro mensaje.
-
-> Let's do a mock interview in English. Start with CHALLENGE.md. Let me clarify the requirements and propose a plan. Only switch to coding partner when I explicitly ask you to work on an implementation step.
-
 ## Ejecutar
 
 Usá un JDK 21 y conexión a internet para la primera descarga. El wrapper incluido obtiene Gradle 8.14.3. El proyecto usa Kotlin 2.2.21 y JUnit 5.12.2. Podés trabajar en un proceso sin configurar servicios externos.

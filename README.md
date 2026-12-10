@@ -56,7 +56,6 @@ src/main/kotlin/interview/
   Main.kt              Dos consumidores y publicación de dos eventos
 src/test/kotlin/lab/    Laboratorio original con una carrera intencional
 archive/               Implementación anterior, fuera del código activo
-PLAN.md                Decisiones y asuntos pendientes de la práctica
 ```
 
 Usamos una sola JVM, memoria local y utilidades estándar de Java. No hay coroutines, bases de datos, servicios externos, frameworks de inyección de dependencias ni capas adicionales.
@@ -181,5 +180,3 @@ La ejecución de Gradle en el entorno de trabajo quedó bloqueada al abrir un so
 El laboratorio [RaceLabTest.kt](src/test/kotlin/lab/RaceLabTest.kt) reproduce deliberadamente una carrera: que pase significa que consiguió mostrar el problema, no que valide el collector. Además, conserva una construcción de `Event` sin el timestamp que ahora es obligatorio; debe adaptarse antes de ejecutar `./gradlew test`.
 
 La primera solución y sus tests están en [archive/previous-solution](archive/previous-solution). Se conservaron como referencia cuando decidimos reescribir por partes. No participan del build activo y sus pruebas no validan la API actual.
-
-Para retomar la práctica, ver [PLAN.md](PLAN.md) y las pautas de [AGENTS.md](AGENTS.md).
